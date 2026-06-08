@@ -1,0 +1,100 @@
+{
+  "propeller": {
+    "n_blades": 3,
+    "radius": 0.5,
+    "hub_radius": 0.06,
+    "d_to_D": 8.333333333333334,
+    "hub_length": 0.14,
+    "hub_blend_length": 0.03,
+    "stations": [
+      {
+        "r_frac": 0.12,
+        "chord": 0.07,
+        "twist": 35.0,
+        "airfoil_name": "naca4412"
+      },
+      {
+        "r_frac": 0.3,
+        "chord": 0.065,
+        "twist": 25.0,
+        "airfoil_name": "naca4412"
+      },
+      {
+        "r_frac": 0.5,
+        "chord": 0.055,
+        "twist": 18.0,
+        "airfoil_name": "naca2412"
+      },
+      {
+        "r_frac": 0.7,
+        "chord": 0.042,
+        "twist": 12.0,
+        "airfoil_name": "clarky"
+      },
+      {
+        "r_frac": 0.85,
+        "chord": 0.03,
+        "twist": 8.0,
+        "airfoil_name": "clarky"
+      },
+      {
+        "r_frac": 1.0,
+        "chord": 0.012,
+        "twist": 5.0,
+        "airfoil_name": "n0012"
+      }
+    ],
+    "n_span_points": 80,
+    "n_profile_points": 160
+  },
+  "performance": {
+    "objective": "efficiency",
+    "rpm": 2200,
+    "advance_speed": 8.0,
+    "air_density": 1.225,
+    "dynamic_viscosity": 1.81e-05,
+    "min_advance_speed": 0.5,
+    "annuli": 40,
+    "max_iterations": 60,
+    "tolerance": 1e-06,
+    "relaxation": 0.35,
+    "root_cutout_fraction": 0.0,
+    "include_tip_loss": true,
+    "include_root_loss": true,
+    "power_penalty_weight": 0.0,
+    "cl_alpha_scale": 1.0,
+    "cl_slope_scale": 0.95,
+    "alpha0_camber_scale_deg": 20.0,
+    "cl_stall_deg": 14.0,
+    "cd0_base": 0.008,
+    "cd0_thickness_weight": 0.06,
+    "cd0_camber_weight": 0.08,
+    "cd0_te_gap_weight": 0.2,
+    "cd2_factor": 0.01,
+    "stall_softening": 0.65,
+    "minimum_thrust_ratio": 0.9,
+    "minimum_efficiency_ratio": 0.0,
+    "thrust_target_n": null
+  },
+  "optimization": {
+    "enabled": true,
+    "population_size": 24,
+    "max_generations": 40,
+    "patience": 8,
+    "elite_count": 4,
+    "tournament_size": 3,
+    "mutation_rate": 0.25,
+    "crossover_rate": 0.85,
+    "required_improvement": 0.05,
+    "target_score": 1.05,
+    "random_seed": 7,
+    "root_thickness_target": 0.18,
+    "tip_thickness_target": 0.08,
+    "root_camber_target": 0.03,
+    "tip_camber_target": 0.01,
+    "thickness_weight": 0.65,
+    "camber_weight": 0.2,
+    "te_gap_weight": 0.1,
+    "smoothness_weight": 0.05
+  }
+}
